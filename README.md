@@ -16,3 +16,7 @@ sbt examples/run
 then choose 1 for http example or 2 for streaming example 
 
 The http example will bind to port 8080. point your browesr to localhost:8080/frontend in order to initiate a request. 
+
+Tracing akka streams (scalar 2017):
+
+[![Tracing Akka Steams with htrach](http://i.imgur.com/SpbeaUM.png)](http://www.youtube.com/watch?v=HxQUJThYvw8 "Tracing Akka Streams")
