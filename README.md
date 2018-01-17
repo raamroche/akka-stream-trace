@@ -71,4 +71,4 @@ Videos:
 
 Tracing akka streams (scalar 2017):
 
-[![Tracing Akka Steams with htrach](http://i.imgur.com/SpbeaUM.png)](http://www.youtube.com/watch?v=HxQUJThYvw8 "Tracing Akka Streams")
+[![Tracing Akka Steams with htrach](http://i.imgur.com/SpbeaUM.png)](https://youtu.be/8KzwIj1cG1A?list=PL8NC5lCgGs6Pd7RCawHK4XN0oq23oRe7U "Tracing Akka Streams")
